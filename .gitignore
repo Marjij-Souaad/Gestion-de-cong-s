@@ -1,0 +1,32 @@
+# ===== Backend (Spring Boot) =====
+# Fichier de config avec mot de passe reel - ne jamais committer
+src/main/resources/application.properties
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**
+!**/src/test/**
+
+# Fichiers uploades localement (justificatifs)
+uploads/*
+!uploads/justificatifs/.gitkeep
+
+# ===== Frontend (React / Vite) =====
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log

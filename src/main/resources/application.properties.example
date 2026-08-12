@@ -1,0 +1,30 @@
+# PostgreSQL
+# Copier ce fichier en "application.properties" et adapter les valeurs ci-dessous
+spring.datasource.url=jdbc:postgresql://localhost:5432/gestion_conges
+spring.datasource.username=postgres
+spring.datasource.password=your_password_here
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.properties.hibernate.format_sql=true
+
+# Port
+server.port=8080
+
+# Upload justificatifs
+# Adapter ce chemin vers un dossier local existant sur votre machine
+app.upload.dir=/absolute/path/to/uploads/justificatifs
+spring.servlet.multipart.enabled=true
+spring.servlet.multipart.max-file-size=5MB
+spring.servlet.multipart.max-request-size=5MB
+
+spring.jpa.open-in-view=false
+server.tomcat.max-http-form-post-size=10MB
+server.tomcat.max-swallow-size=10MB
+
+# JWT
+# Générer votre propre clé secrète (256 bits minimum), ne jamais réutiliser celle-ci en production
+jwt.secret=change_this_to_a_random_256_bit_secret_key

@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Palette marocaine — GSM */
+  --color-cream: #FAF8F3;
+  --color-cream-dark: #F1ECDF;
+  --color-ink: #1E2333;
+  --color-ink-soft: #4A5169;
+
+  --color-majorelle-50: #EEF1FC;
+  --color-majorelle-100: #D6DDF6;
+  --color-majorelle-300: #7C8DDD;
+  --color-majorelle-500: #2E3F9E;
+  --color-majorelle-600: #26357F;
+  --color-majorelle-700: #1D2A66;
+
+  --color-emerald-50: #E8F6F0;
+  --color-emerald-100: #C5EADC;
+  --color-emerald-500: #0E8F6E;
+  --color-emerald-600: #0B7458;
+
+  --color-gold-50: #FBF3E1;
+  --color-gold-100: #F3E1B3;
+  --color-gold-400: #E0B84F;
+  --color-gold-500: #C99A2E;
+  --color-gold-600: #A87D1E;
+
+  --color-terracotta-500: #B85C42;
+  --color-crimson-500: #B23A48;
+
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-arabic: 'Noto Naskh Arabic', 'Traditional Arabic', serif;
+
+  --radius-card: 1rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-arabic, [dir="rtl"] {
+  font-family: var(--font-arabic);
+}
+
+.zellige-corner {
+  background-image:
+    radial-gradient(circle at 1px 1px, var(--color-majorelle-300) 1.4px, transparent 1.5px);
+  background-size: 22px 22px;
+  opacity: 0.18;
+  mask-image: radial-gradient(circle at center, black 0%, transparent 75%);
+}
+
+.print-only { display: none; }
+
+@media print {
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+  body { background: white; }
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-thumb { background: var(--color-majorelle-300); border-radius: 999px; }
+::-webkit-scrollbar-track { background: transparent; }
